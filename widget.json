@@ -1620,16 +1620,16 @@
                       "box": [0,0,1000,1000],
                       "color": "#80421e",
                       "radius": 9,
-                      "when": "item.heatState",
-                      "equals": "heating"
+                      "when": "item.target",
+                      "compare": {"left": "item.temperature", "right": "item.target", "op": "below", "offset": -2}
                     },
                     {
                       "op": "rect",
                       "box": [0,0,1000,1000],
                       "color": "#365b48",
                       "radius": 9,
-                      "when": "item.heatState",
-                      "equals": "atTarget"
+                      "when": "item.target",
+                      "compare": {"left": "item.temperature", "right": "item.target", "op": "within", "offset": 2}
                     },
                     {
                       "op": "text",
@@ -1706,16 +1706,16 @@
                       "box": [0,0,1000,1000],
                       "color": "#80421e",
                       "radius": 9,
-                      "when": "item.heatState",
-                      "equals": "heating"
+                      "when": "item.target",
+                      "compare": {"left": "item.temperature", "right": "item.target", "op": "below", "offset": -2}
                     },
                     {
                       "op": "rect",
                       "box": [0,0,1000,1000],
                       "color": "#365b48",
                       "radius": 9,
-                      "when": "item.heatState",
-                      "equals": "atTarget"
+                      "when": "item.target",
+                      "compare": {"left": "item.temperature", "right": "item.target", "op": "within", "offset": 2}
                     },
                     {
                       "op": "text",
@@ -1790,16 +1790,16 @@
                       "box": [0,0,1000,1000],
                       "color": "#80421e",
                       "radius": 9,
-                      "when": "item.heatState",
-                      "equals": "heating"
+                      "when": "item.target",
+                      "compare": {"left": "item.temperature", "right": "item.target", "op": "below", "offset": -2}
                     },
                     {
                       "op": "rect",
                       "box": [0,0,1000,1000],
                       "color": "#365b48",
                       "radius": 9,
-                      "when": "item.heatState",
-                      "equals": "atTarget"
+                      "when": "item.target",
+                      "compare": {"left": "item.temperature", "right": "item.target", "op": "within", "offset": 2}
                     },
                     {
                       "op": "text",
