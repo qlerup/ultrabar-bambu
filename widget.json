@@ -1548,16 +1548,23 @@
           "expanded": [
             {
               "op": "text",
-              "text": "{values.title}  ·  {values.status}",
-              "box": [50,52,205,85],
-              "size": 14,
+              "text": "{values.title}",
+              "box": [28,35,267,100],
+              "size": 18,
               "bold": true,
               "unless": "settings.hideDisplayName"
             },
             {
               "op": "text",
+              "text": "{values.status}",
+              "box": [28,150,267,90],
+              "size": 15,
+              "bold": true
+            },
+            {
+              "op": "text",
               "text": "{values.progress}%",
-              "box": [50,285,205,178],
+              "box": [28,258,267,165],
               "size": 27,
               "bold": true,
               "when": "printer.fresh"
@@ -1565,21 +1572,14 @@
             {
               "op": "text",
               "text": "—",
-              "box": [50,285,205,178],
+              "box": [28,258,267,165],
               "size": 27,
               "bold": true,
               "unless": "printer.fresh"
             },
             {
-              "op": "text",
-              "text": "{values.job}",
-              "box": [50,475,205,73],
-              "size": 11,
-              "when": "settings.showJob"
-            },
-            {
               "op": "bar",
-              "box": [50,565,205,13],
+              "box": [28,440,267,13],
               "source": "values.progress",
               "color": "$accent",
               "radius": 2
@@ -1587,22 +1587,29 @@
             {
               "op": "text",
               "text": "{values.remaining}",
-              "box": [50,605,205,70],
-              "size": 10,
+              "box": [28,495,267,120],
+              "size": 18,
               "color": "#a5b9c3",
               "when": "settings.showRemaining"
             },
             {
               "op": "text",
               "text": "Layer {values.layers}",
-              "box": [50,690,205,70],
-              "size": 10,
+              "box": [28,642,267,120],
+              "size": 18,
               "color": "#a5b9c3",
               "when": "settings.showLayers"
             },
             {
+              "op": "text",
+              "text": "{values.job}",
+              "box": [28,845,944,125],
+              "size": 18,
+              "when": "settings.showJob"
+            },
+            {
               "op": "group",
-              "box": [280,62,670,845],
+              "box": [315,35,657,770],
               "children": [
                 {
                   "op": "grid",
@@ -1919,14 +1926,6 @@
                 }
               ],
               "when": "settings.showTemperatures"
-            },
-            {
-              "op": "text",
-              "text": "{values.status}",
-              "box": [50,52,205,85],
-              "size": 14,
-              "bold": true,
-              "when": "settings.hideDisplayName"
             }
           ]
         },

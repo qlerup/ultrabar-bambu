@@ -46,13 +46,14 @@ def nozzle_cells():
 def details():
     # The printer heading shares the top of the card with the tool grid.
     nodes = [
-        text('{values.title}  ·  {values.status}', [50, 52, 205, 85], 14, bold=True),
-        text('{values.progress}%', [50, 285, 205, 178], 27, bold=True, when='printer.fresh'),
-        text('\u2014', [50, 285, 205, 178], 27, bold=True, unless='printer.fresh'),
-        text('{values.job}', [50, 475, 205, 73], 11, when='settings.showJob'),
-        dict(op='bar', box=[50, 565, 205, 13], source='values.progress', color='$accent', radius=2),
-        text('{values.remaining}', [50, 605, 205, 70], 10, color=MUTED, when='settings.showRemaining'),
-        text('Layer {values.layers}', [50, 690, 205, 70], 10, color=MUTED, when='settings.showLayers'),
+        text('{values.title}', [28, 35, 267, 100], 18, bold=True, unless='settings.hideDisplayName'),
+        text('{values.status}', [28, 150, 267, 90], 15, bold=True),
+        text('{values.progress}%', [28, 258, 267, 165], 27, bold=True, when='printer.fresh'),
+        text('\u2014', [28, 258, 267, 165], 27, bold=True, unless='printer.fresh'),
+        dict(op='bar', box=[28, 440, 267, 13], source='values.progress', color='$accent', radius=2),
+        text('{values.remaining}', [28, 495, 267, 120], 18, color=MUTED, when='settings.showRemaining'),
+        text('Layer {values.layers}', [28, 642, 267, 120], 18, color=MUTED, when='settings.showLayers'),
+        text('{values.job}', [28, 845, 944, 125], 18, when='settings.showJob'),
     ]
     grid = dict(op='grid', box=[0, 0, 785, 1000], source='printer.nozzle_readings',
                 children=nozzle_cells(), gap=5)
@@ -63,6 +64,6 @@ def details():
         dict(op='group', box=[803, 0, 197, 485], children=thermometer('Chamber', 'chamber_temper')),
         dict(op='group', box=[803, 515, 197, 485], children=thermometer('Bed', 'bed_temper')),
     ]
-    nodes.append(dict(op='group', box=[280, 62, 670, 845], children=tool_area,
+    nodes.append(dict(op='group', box=[315, 35, 657, 770], children=tool_area,
                       when='settings.showTemperatures'))
     return nodes
