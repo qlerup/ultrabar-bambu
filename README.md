@@ -3,7 +3,7 @@
 This release uses Studio 0.52.77 or newer. Install the package in Studio. The
 package supplies its settings panel, including the available choices, colors
 and defaults. Save and Deploy applies each placed card's settings to Core.
-The widget compares each live nozzle temperature with its target. A nozzle more than 2 °C below an active target shows orange. Within 2 °C it shows soft green. An inactive or missing target, or a nozzle cooling from above that range, uses the normal background.
+The widget compares each live nozzle temperature with its target. A nozzle more than 2 °C below an active target shows orange. Within 2 °C it shows soft green. More than 2 degrees above an active target shows blue for cooling. An inactive or missing target uses the normal background.
 
 H2C and H3C temperature presets use at least two rows.
 
@@ -152,7 +152,7 @@ behaviors still require an appropriate Studio adapter/runtime update.
 
 ## Nozzle details
 
-Each hotend tile turns orange while heating toward a positive target and muted green within 2 degrees Celsius of it. With heat off, missing live data, or temperatures above that band, the tile keeps its normal background.
+Each hotend tile turns orange while heating toward a positive target and muted green within 2 degrees Celsius of it. Above that band the tile turns blue until the nozzle cools into range. With heat off or missing live data, the tile keeps its normal background.
 
 H3C shows its nine rack positions in a 3 by 3 grid. H2C uses two rows for reported tools. Each tile shows temperature, material and a color swatch when the printer identifies the filament. A dash marks an unknown material. Chamber and bed temperatures each have their own box in the right-hand column. Each hotend tile shows its numbered title above the temperature on the left and filament material above its color swatch on the right. The expanded card leaves space for the rounded corners and places the printer heading and tools side by side. Version 2.8.0 uses the shared panel host in Studio 0.52.23. The widget package defines the expanded layout and print alert melodies. Future changes to those definitions use the same host.
 

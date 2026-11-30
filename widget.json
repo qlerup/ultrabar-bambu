@@ -1633,6 +1633,14 @@
                     {
                       "op": "rect",
                       "box": [0,0,1000,1000],
+                      "color": "#305d88",
+                      "radius": 9,
+                      "when": "item.target",
+                      "compare": {"left": "item.target", "right": "item.temperature", "op": "below", "offset": -2}
+                    },
+                    {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
                       "color": "#365b48",
                       "radius": 9,
                       "when": "item.target",
@@ -1719,6 +1727,14 @@
                     {
                       "op": "rect",
                       "box": [0,0,1000,1000],
+                      "color": "#305d88",
+                      "radius": 9,
+                      "when": "item.target",
+                      "compare": {"left": "item.target", "right": "item.temperature", "op": "below", "offset": -2}
+                    },
+                    {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
                       "color": "#365b48",
                       "radius": 9,
                       "when": "item.target",
@@ -1799,6 +1815,14 @@
                       "radius": 9,
                       "when": "item.target",
                       "compare": {"left": "item.temperature", "right": "item.target", "op": "below", "offset": -2}
+                    },
+                    {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
+                      "color": "#305d88",
+                      "radius": 9,
+                      "when": "item.target",
+                      "compare": {"left": "item.target", "right": "item.temperature", "op": "below", "offset": -2}
                     },
                     {
                       "op": "rect",

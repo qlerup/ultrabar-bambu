@@ -30,6 +30,8 @@ def nozzle_cells():
         background(),
         dict(background(), color='#80421e', when='item.target',
              compare=dict(left='item.temperature', right='item.target', op='below', offset=-2)),
+        dict(background(), color='#305d88', when='item.target',
+             compare=dict(left='item.target', right='item.temperature', op='below', offset=-2)),
         dict(background(), color='#365b48', when='item.target',
              compare=dict(left='item.temperature', right='item.target', op='within', offset=2)),
         text('hotend.{item.tool}', label_box, 13, bold=True, lookup='labels',
