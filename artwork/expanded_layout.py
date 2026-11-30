@@ -28,6 +28,8 @@ def nozzle_cells():
     color_box = [550, 480, 390, 340]
     return [
         background(),
+        dict(background(), color='#80421e', when='item.heatState', equals='heating'),
+        dict(background(), color='#365b48', when='item.heatState', equals='atTarget'),
         text('hotend.{item.tool}', label_box, 13, bold=True, lookup='labels',
              fallback='Hotend {item.tool}', color=MUTED),
         text('{item.temperature}\u00b0C', temperature_box, 14, bold=True),

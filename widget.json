@@ -1616,6 +1616,22 @@
                       "radius": 9
                     },
                     {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
+                      "color": "#80421e",
+                      "radius": 9,
+                      "when": "item.heatState",
+                      "equals": "heating"
+                    },
+                    {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
+                      "color": "#365b48",
+                      "radius": 9,
+                      "when": "item.heatState",
+                      "equals": "atTarget"
+                    },
+                    {
                       "op": "text",
                       "text": "hotend.{item.tool}",
                       "box": [65,180,465,265],
@@ -1686,6 +1702,22 @@
                       "radius": 9
                     },
                     {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
+                      "color": "#80421e",
+                      "radius": 9,
+                      "when": "item.heatState",
+                      "equals": "heating"
+                    },
+                    {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
+                      "color": "#365b48",
+                      "radius": 9,
+                      "when": "item.heatState",
+                      "equals": "atTarget"
+                    },
+                    {
                       "op": "text",
                       "text": "hotend.{item.tool}",
                       "box": [65,180,465,265],
@@ -1752,6 +1784,22 @@
                       "box": [0,0,1000,1000],
                       "color": "#23333f",
                       "radius": 9
+                    },
+                    {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
+                      "color": "#80421e",
+                      "radius": 9,
+                      "when": "item.heatState",
+                      "equals": "heating"
+                    },
+                    {
+                      "op": "rect",
+                      "box": [0,0,1000,1000],
+                      "color": "#365b48",
+                      "radius": 9,
+                      "when": "item.heatState",
+                      "equals": "atTarget"
                     },
                     {
                       "op": "text",
