@@ -1649,7 +1649,7 @@
                     {
                       "op": "text",
                       "text": "hotend.{item.tool}",
-                      "box": [65,180,465,265],
+                      "box": [55,180,390,265],
                       "size": 13,
                       "bold": true,
                       "lookup": "labels",
@@ -1659,14 +1659,14 @@
                     {
                       "op": "text",
                       "text": "{item.temperature}°C",
-                      "box": [65,480,465,340],
+                      "box": [55,480,390,340],
                       "size": 14,
                       "bold": true
                     },
                     {
                       "op": "text",
                       "text": "{item.material}",
-                      "box": [550,180,390,265],
+                      "box": [455,180,315,640],
                       "size": 12,
                       "when": "item.material",
                       "align": "center"
@@ -1674,7 +1674,7 @@
                     {
                       "op": "text",
                       "text": "filament.{item.filamentProfile}",
-                      "box": [550,180,390,265],
+                      "box": [455,180,315,640],
                       "size": 12,
                       "unless": "item.material",
                       "lookup": "labels",
@@ -1682,8 +1682,8 @@
                     },
                     {
                       "op": "swatch",
-                      "box": [550,480,390,340],
-                      "size": 13,
+                      "box": [785,120,185,760],
+                      "size": 32,
                       "color": "@item.color",
                       "radius": 2,
                       "when": "item.color"
@@ -1691,7 +1691,7 @@
                     {
                       "op": "text",
                       "text": "—",
-                      "box": [550,480,390,340],
+                      "box": [785,120,185,760],
                       "size": 9,
                       "unless": "item.color",
                       "align": "center",
@@ -1743,7 +1743,7 @@
                     {
                       "op": "text",
                       "text": "hotend.{item.tool}",
-                      "box": [65,180,465,265],
+                      "box": [55,180,390,265],
                       "size": 13,
                       "bold": true,
                       "lookup": "labels",
@@ -1753,14 +1753,14 @@
                     {
                       "op": "text",
                       "text": "{item.temperature}°C",
-                      "box": [65,480,465,340],
+                      "box": [55,480,390,340],
                       "size": 14,
                       "bold": true
                     },
                     {
                       "op": "text",
                       "text": "{item.material}",
-                      "box": [550,180,390,265],
+                      "box": [455,180,315,640],
                       "size": 12,
                       "when": "item.material",
                       "align": "center"
@@ -1768,7 +1768,7 @@
                     {
                       "op": "text",
                       "text": "filament.{item.filamentProfile}",
-                      "box": [550,180,390,265],
+                      "box": [455,180,315,640],
                       "size": 12,
                       "unless": "item.material",
                       "lookup": "labels",
@@ -1776,8 +1776,8 @@
                     },
                     {
                       "op": "swatch",
-                      "box": [550,480,390,340],
-                      "size": 13,
+                      "box": [785,120,185,760],
+                      "size": 32,
                       "color": "@item.color",
                       "radius": 2,
                       "when": "item.color"
@@ -1785,7 +1785,7 @@
                     {
                       "op": "text",
                       "text": "—",
-                      "box": [550,480,390,340],
+                      "box": [785,120,185,760],
                       "size": 9,
                       "unless": "item.color",
                       "align": "center",
@@ -1835,7 +1835,7 @@
                     {
                       "op": "text",
                       "text": "hotend.{item.tool}",
-                      "box": [65,180,465,265],
+                      "box": [55,180,390,265],
                       "size": 13,
                       "bold": true,
                       "lookup": "labels",
@@ -1845,14 +1845,14 @@
                     {
                       "op": "text",
                       "text": "{item.temperature}°C",
-                      "box": [65,480,465,340],
+                      "box": [55,480,390,340],
                       "size": 14,
                       "bold": true
                     },
                     {
                       "op": "text",
                       "text": "{item.material}",
-                      "box": [550,180,390,265],
+                      "box": [455,180,315,640],
                       "size": 12,
                       "when": "item.material",
                       "align": "center"
@@ -1860,7 +1860,7 @@
                     {
                       "op": "text",
                       "text": "filament.{item.filamentProfile}",
-                      "box": [550,180,390,265],
+                      "box": [455,180,315,640],
                       "size": 12,
                       "unless": "item.material",
                       "lookup": "labels",
@@ -1868,8 +1868,8 @@
                     },
                     {
                       "op": "swatch",
-                      "box": [550,480,390,340],
-                      "size": 13,
+                      "box": [785,120,185,760],
+                      "size": 32,
                       "color": "@item.color",
                       "radius": 2,
                       "when": "item.color"
@@ -1877,7 +1877,7 @@
                     {
                       "op": "text",
                       "text": "—",
-                      "box": [550,480,390,340],
+                      "box": [785,120,185,760],
                       "size": 9,
                       "unless": "item.color",
                       "align": "center",

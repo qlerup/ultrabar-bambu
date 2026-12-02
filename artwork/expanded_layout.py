@@ -22,10 +22,10 @@ def thermometer(title, field):
 
 
 def nozzle_cells():
-    label_box = [65, 180, 465, 265]
-    temperature_box = [65, 480, 465, 340]
-    material_box = [550, 180, 390, 265]
-    color_box = [550, 480, 390, 340]
+    label_box = [55, 180, 390, 265]
+    temperature_box = [55, 480, 390, 340]
+    material_box = [455, 180, 315, 640]
+    color_box = [785, 120, 185, 760]
     return [
         background(),
         dict(background(), color='#80421e', when='item.target',
@@ -40,7 +40,7 @@ def nozzle_cells():
         text('{item.material}', material_box, 12, when='item.material', align='center'),
         text('filament.{item.filamentProfile}', material_box, 12, unless='item.material',
              lookup='labels', align='center'),
-        dict(op='swatch', box=color_box, size=13, color='@item.color', radius=2, when='item.color'),
+        dict(op='swatch', box=color_box, size=32, color='@item.color', radius=2, when='item.color'),
         text('\u2014', color_box, 9, unless='item.color', align='center', color=MUTED),
     ]
 
