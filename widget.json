@@ -24,6 +24,13 @@
         "api": 2,
         "settings": {
           "api": 1,
+          "tabs": [
+            {"id": "printer", "label": "Printer", "fields": ["showControls"]},
+            {"id": "card", "label": "Card", "fields": ["hideDisplayName", "primary", "secondary"]},
+            {"id": "expanded", "label": "Expanded", "fields": ["expandedSlots", "liquidMotion", "showJob", "showRemaining", "showLayers", "showTemperatures"]},
+            {"id": "colors", "label": "Colors", "fields": ["background", "textColor", "accent"]},
+            {"id": "alerts", "label": "Alerts", "fields": ["printAlerts", "wakeOnAlert"]}
+          ],
           "fields": [
             {
               "key": "hideDisplayName",
@@ -166,6 +173,7 @@
           ]
         },
         "connection": {
+          "tab": "printer",
           "provider": "bambu-lan",
           "key": "printerId",
           "label": "Printer",

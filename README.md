@@ -1,6 +1,6 @@
 # Bambu for UltraBar Studio
 
-This release uses Studio 0.52.77 or newer. Install the package in Studio. The
+This release uses Studio 0.52.81 or newer. Install the package in Studio. The
 package supplies its settings panel, including the available choices, colors
 and defaults. Save and Deploy applies each placed card's settings to Core.
 The widget compares each live nozzle temperature with its target. A nozzle more than 2 °C below an active target shows orange. Within 2 °C it shows soft green. More than 2 degrees above an active target shows blue for cooling. An inactive or missing target uses the normal background.
@@ -12,14 +12,24 @@ your PC**, choose a printer for each widget, then Save and Deploy. Studio sends
 live readings to Core through the same channel as CPU, RAM and drive widgets.
 No printer setup or companion app is required on Core.
 
-Requires **Studio 0.52.77+**, root-enabled ARM32 CB01 / LineOS 1.0.9, and compatible
+Requires **Studio 0.52.81+**, root-enabled ARM32 CB01 / LineOS 1.0.9, and compatible
 Bambu LAN firmware. Keep Studio running for live readings and controls.
+
+## Widget settings
+
+| Tab | Settings |
+| --- | --- |
+| Printer | Select or manage printers and choose whether to show printer controls. |
+| Card | Choose the main and secondary readings and the visibility of the display name. |
+| Expanded | Set the unfolded size and animation, and choose which print details appear. |
+| Colors | Set the background, text and accent colors. |
+| Alerts | Enable print notifications and sounds, and choose whether alerts wake the screen. |
 
 ## Connect printers
 
 1. Install or update **Bambu** (`studio.bambu`) from Store. Existing placed widgets
    stay in your layout; new users drag the widget onto Core.
-2. Select the widget and choose **Manage printers → Add printer** in Studio.
+2. Select the widget and open **Printer → Manage printers → Add printer** in Studio.
 3. Choose the printer model and enter a name, private IPv4 address, serial number and eight-character LAN code.
    **Search local network** can fill the address and serial. Enter the code yourself.
 4. Choose **Check connection**, compare the SHA-256 fingerprint with a trusted
