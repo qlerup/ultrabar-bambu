@@ -1,6 +1,6 @@
 # Bambu for UltraBar Studio
 
-This release uses Studio 0.52.81 or newer. Install the package in Studio. The
+This release uses Studio 0.52.83 or newer. Install the package in Studio. The
 package supplies its settings panel, including the available choices, colors
 and defaults. Save and Deploy applies each placed card's settings to Core.
 The widget compares each live nozzle temperature with its target. A nozzle more than 2 °C below an active target shows orange. Within 2 °C it shows soft green. More than 2 degrees above an active target shows blue for cooling. An inactive or missing target uses the normal background.
@@ -12,7 +12,7 @@ your PC**, choose a printer for each widget, then Save and Deploy. Studio sends
 live readings to Core through the same channel as CPU, RAM and drive widgets.
 No printer setup or companion app is required on Core.
 
-Requires **Studio 0.52.81+**, root-enabled ARM32 CB01 / LineOS 1.0.9, and compatible
+Requires **Studio 0.52.83+**, root-enabled ARM32 CB01 / LineOS 1.0.9, and compatible
 Bambu LAN firmware. Keep Studio running for live readings and controls.
 
 ## Widget settings
@@ -23,7 +23,7 @@ Bambu LAN firmware. Keep Studio running for live readings and controls.
 | Card | Choose the main and secondary readings and the visibility of the display name. |
 | Expanded | Set the unfolded size and animation, and choose which print details appear. |
 | Colors | Set the background, text and accent colors. |
-| Alerts | Enable print notifications and sounds, and choose whether alerts wake the screen. |
+| Alerts | Choose sounds for print completion and errors, enable notifications, and set screen wake. |
 
 ## Connect printers
 
@@ -49,8 +49,10 @@ A blank code keeps the saved code only for the same address and serial.
 Enable **Print notifications and sounds** in the widget settings, then choose
 **Save** and **Deploy**. Bambu sends a Core Notifications banner with the printer
 name when a print finishes or the printer reports a print failure or error.
-A bright bell chime marks completion, and a separate descending tone alerts
-you to an error. Keep Studio running and connected. CoreBAR plays the sound
+Under **Alerts**, set **Print complete sound** and **Print error sound** independently.
+Choose **Completion chime**, **Error tone**, **Soft ping**, or **Silent** for either event.
+Silent keeps the banner and follows your usual screen wake setting. Existing cards
+default to the completion chime for a finished print and the error tone for a failure. Keep Studio running and connected. CoreBAR plays the sound
 at 80% media volume and restores the previous level afterward.
 
 **Wake screen for print alerts** is on by default when alerts are enabled.

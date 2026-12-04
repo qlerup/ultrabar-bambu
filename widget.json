@@ -29,7 +29,7 @@
             {"id": "card", "label": "Card", "fields": ["hideDisplayName", "primary", "secondary"]},
             {"id": "expanded", "label": "Expanded", "fields": ["expandedSlots", "liquidMotion", "showJob", "showRemaining", "showLayers", "showTemperatures"]},
             {"id": "colors", "label": "Colors", "fields": ["background", "textColor", "accent"]},
-            {"id": "alerts", "label": "Alerts", "fields": ["printAlerts", "wakeOnAlert"]}
+            {"id": "alerts", "label": "Alerts", "fields": ["printAlerts", "completionSound", "errorSound", "wakeOnAlert"]}
           ],
           "fields": [
             {
@@ -146,6 +146,8 @@
               "default": false,
               "help": "Show a Core banner and play a distinct tone when a print finishes or the printer reports an error. Keep Studio connected."
             },
+            {"key": "completionSound", "type": "choice", "label": "Print complete sound", "default": "success", "options": [{"value": "success", "label": "Completion chime"}, {"value": "error", "label": "Error tone"}, {"value": "ping", "label": "Soft ping"}, {"value": "silent", "label": "Silent"}]},
+            {"key": "errorSound", "type": "choice", "label": "Print error sound", "default": "error", "options": [{"value": "success", "label": "Completion chime"}, {"value": "error", "label": "Error tone"}, {"value": "ping", "label": "Soft ping"}, {"value": "silent", "label": "Silent"}]},
             {
               "key": "wakeOnAlert",
               "label": "Wake screen for print alerts",
@@ -1961,7 +1963,9 @@
             }
           ]
         },
+        "soundSettings": {"success": "completionSound", "error": "errorSound"},
         "sounds": {
+          "ping": [[660,220,"bell"]],
           "success": [
             [
               1046.5,

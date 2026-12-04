@@ -109,8 +109,6 @@ def main():
     expanded=importlib.util.module_from_spec(module)
     module.loader.exec_module(expanded)
     panel['layout']['expanded']=expanded.details()
-    panel['sounds']={event:[note for hz in melody for note in ([hz,160],[0,30])]
-                     for event,melody in {'success':[523.25,659.25,783.99],'error':[740,440,440]}.items()}
     raw=json.dumps(package,indent=2)
     if len(raw.encode('utf-8'))>=65536:
         # Keep each shape on one line and the surrounding package easy to review.
